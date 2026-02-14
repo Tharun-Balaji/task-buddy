@@ -10,7 +10,7 @@ function Login() {
       {/* Login Form */}
       <div className="ml-0  w-screen md:w-[40%] h-screen flex flex-col justify-center items-center relative">
         <div className="flex ml-[-180px] mt-[-140px] justify-center items-center h-full">
-          <div className="flex w-[168px] h-[37px] ml-[-30px] md:ml-[-110px] ">
+          <div className="flex w-[168px] h-[37px] ml-[-30px] md:ml-[-110px] mb-[-15px] md:mb-0 mt-[285px] md:mt-0">
             <img src={task_image} />
             <h1 className="whitespace-nowrap text-xl ml-2 text-center text-[26.19px] font-semibold text-[#7B1984]">
               Task Buddy
@@ -29,6 +29,13 @@ function Login() {
         >
           <img src={Google} className="ml-[-30px] md:ml-[-80px]" />
         </div>
+
+        <img
+          src={circle}
+          width="177px"
+          height="177px"
+          className="md:hidden mb-[100px]"
+        />
       </div>
 
       {/* Photos */}

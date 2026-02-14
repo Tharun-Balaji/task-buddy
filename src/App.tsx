@@ -4,6 +4,7 @@
 // import './App.css'
 
 import Login from "./pages/Login";
+import TaskBuddy from "./pages/TaskBuddy";
 
 function App() {
   // const [count, setCount] = useState(0);
@@ -32,7 +33,8 @@ function App() {
     //   </p>
     // </>
     <div className="h-screen w-screen bg-[#FFF9F9]">
-      <Login />
+      {/* <Login /> */}
+      <TaskBuddy />
     </div>
   );
 }
